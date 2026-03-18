@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --olive: #5A5A40;
+  --cream: #f5f5f0;
+  --stone-900: #1c1917;
+  --card-bg: #ffffff;
+  --stone-500: #78716c;
+  --stone-600: #57534e;
+  --stone-400: #a8a29e;
+}
+
+.dark {
+  --olive: #a3a385;
+  --cream: #0c0a09;
+  --stone-900: #f5f5f0;
+  --card-bg: #1c1917;
+  --stone-500: #a8a29e;
+  --stone-600: #d6d3d1;
+  --stone-400: #78716c;
+}
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-olive: var(--olive);
+  --color-cream: var(--cream);
+  --color-stone-900: var(--stone-900);
+  --color-stone-500: var(--stone-500);
+  --color-stone-600: var(--stone-600);
+  --color-stone-400: var(--stone-400);
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-cream text-stone-900 transition-colors duration-300;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.pill-image {
+  border-radius: 9999px;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+
+.card {
+  @apply bg-[var(--card-bg)] rounded-[32px] shadow-sm transition-colors duration-300;
+}
+
+.active-tab {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
